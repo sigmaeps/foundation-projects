@@ -1,0 +1,61 @@
+Statistics foundations
+
+Descriptive stats, distributions, moments
+Probability theory — conditional, Bayes, independence
+Hypothesis testing, p-values, confidence intervals
+Regression — linear, logistic, regularization
+MLE and MAP estimation
+Bayesian inference
+Time series — stationarity, ARIMA, forecasting
+Causal inference — DAGs, do-calculus, difference-in-differences
+Econometrics — panel data, instrumental variables, fixed effects
+
+Machine Learning
+
+Supervised — linear models, trees, ensembles, SVMs
+Unsupervised — clustering, PCA, dimensionality reduction
+Neural networks — feedforward, backprop, optimization
+CNNs, RNNs, attention, transformers
+Generative models — VAEs, GANs, diffusion
+Graph neural networks
+Model evaluation — bias/variance, cross-validation, metrics
+Feature engineering and selection
+MLOps — experiment tracking, deployment, monitoring
+
+Operations Research
+
+Linear programming — simplex, duality
+Integer programming — branch and bound, cutting planes
+Network flow — shortest path, max flow, min cost
+Nonlinear programming — convexity, KKT conditions
+Stochastic programming — two-stage, chance constraints
+Dynamic programming — Bellman, value iteration
+Simulation — Monte Carlo, discrete event
+Metaheuristics — simulated annealing, genetic algorithms
+Combinatorial optimization — covering, packing, sequencing, scheduling
+Supply chain models — inventory, routing, facility location
+
+Game Theory
+
+Normal form games — Nash equilibrium, dominant strategies
+Extensive form — backward induction, subgame perfection
+Repeated games — folk theorem, cooperation
+Mechanism design — revelation principle, VCG
+Principal-agent — moral hazard, adverse selection
+Matching theory — stable matching, market design
+Cooperative game theory — Shapley value, core
+Auction theory
+Equilibrium concepts — correlated, Bayesian Nash
+
+Reinforcement Learning
+
+MDPs — states, actions, rewards, transitions
+Bellman equations — value function, Q-function
+Dynamic programming — policy iteration, value iteration
+Model-free — Q-learning, SARSA, TD learning
+Policy gradient — REINFORCE, actor-critic, PPO
+Deep RL — DQN, A3C, SAC
+Multi-agent RL
+POMDPs — partial observability
+Exploration vs exploitation — UCB, Thompson sampling
+Inverse RL and imitation learning
