@@ -1,0 +1,10 @@
+data/
+*.db
+*.sqlite
+*.csv
+__pycache__/
+*.pyc
+.enc
+*.log
+calibration.yaml
+notes/
